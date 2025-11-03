@@ -1,0 +1,19 @@
+{
+  "name": "nola-backend",
+  "version": "0.1.0",
+  "description": "Backend - Express + Postgres",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "pg": "*"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
